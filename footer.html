@@ -19,3 +19,9 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 </script>
+
+<script>
+  document.querySelectorAll('a[href^="pdfs/"]').forEach(link => {
+    link.setAttribute('target', '_blank');
+  });
+</script>
