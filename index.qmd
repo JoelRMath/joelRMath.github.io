@@ -36,9 +36,9 @@ I am inherently multidisciplinary, and my core strength lies in the following ap
 2. **Rapid Learning:** Quickly internalizing and mastering the specific theoretical frameworks required for the domain.
 3. **Solution Delivery:** Translating quantitative analysis and model structures into functional tools and actionable insights.
 
-A rigorous, and often creative, mathematical formulation allows for the translation of complex phenomena into strategic advantages. While my background spans diverse scientific domains, my current focus is on **Operations Research and Applied Data Science**, where I build functional prototypes to solve logistical, operational, and organizational challenges.
+A rigorous, and often creative, mathematical formulation allows for the translation of complex phenomena into strategic advantages. While my background spans diverse scientific domains, my current focus is on **Operations Research and Applied Data Science**, where I build functional prototypes to solve logistical, operational, and organizational challenges.  
 
-**[Explore my Operations Research Prototypes](https://joelRMath.github.io/ORProto/index.html)**.
+**[Explore my Operations Research Prototypes](https://joelRMath.github.io/ORProto/)**.
 
 The analytical engines driving these applied OR solutions are built upon the same rigorous mathematical, statistical, and computational foundations I have utilized throughout my scientific work. Below is a detailed summary of this core expertise, organized by topic and supported by peer-reviewed publications.
 
