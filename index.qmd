@@ -38,12 +38,12 @@ I am inherently multidisciplinary, and my core strength lies in the following ap
 
 A rigorous, and often creative, mathematical formulation allows for the translation of complex phenomena into strategic advantages. While my background spans diverse scientific domains, my current focus is on **Operations Research and Applied Data Science**, where I build functional prototypes to solve logistical, operational, and organizational challenges.  
 
-**[Explore my Operations Research Prototypes](https://joelRMath.github.io/ORProto/)**.
+#### [**Explore my Operations Research Prototypes**](https://joelRMath.github.io/ORProto/).
 
 The analytical engines driving these applied OR solutions are built upon the same rigorous mathematical, statistical, and computational foundations I have utilized throughout my scientific work. Below is a detailed summary of this core expertise, organized by topic and supported by peer-reviewed publications.
 
 
-#### Network Analysis
+### Network Analysis
 
 Development and applications of fast graph-based statistical methods (Edge-Count Statistics) derived in the context of the Random Graph with Given Expected Degrees (RGGED) model[^note2] .
 
@@ -51,7 +51,7 @@ Development and applications of fast graph-based statistical methods (Edge-Count
 - **Applications**: Development of the Pathway Resource & Information System (PARIS) `r cite_pub("PARIS")`-`r cite_pub("BB")`-`r cite_pub("BIOIT")`, identification of community structures in networks `r cite_pub("Prot")`, target discovery and enhancement of result reproducibility `r cite_pub("WAP")` 
 - **Programming**: R, R Package Development, R-shiny, Rmd and Java
 
-#### Applied Mathematics and Optimization
+### Applied Mathematics and Optimization
 
 Contributions to mathematical and numerical methods necessary for solving high-dimensional problems.
 
@@ -59,7 +59,7 @@ Contributions to mathematical and numerical methods necessary for solving high-d
 - **Publications**: Characterization of complex molecular mixtures `r cite_pub("HS")`- `r cite_pub("HSS")`-`r cite_pub("HSE")` and their reverse engineering for multiple sclerosis `r cite_pub("Equi")`, and solutions to complex ligand-protein systems `r cite_pub("MathB")`.
 - **Programming**: Java and C
 
-#### Stochastic and Excitable Dynamical Systems
+### Stochastic and Excitable Dynamical Systems
 
 Novel work in theoretical physics and mathematical biology, focusing on stochastic noise, resonance, and rhythmic biological processes.
 
@@ -67,7 +67,7 @@ Novel work in theoretical physics and mathematical biology, focusing on stochast
 - **Publications**: Noise and network-based genesis of the respiratory rhythm `r cite_pub("PRE")`-`r cite_pub("NN")`-`r cite_pub("Bios1")`-`r cite_pub("Bios2")`, noise-based switches for gene expression `r cite_pub("PNAS")`, the essential role of slow and fast dynamics in coherence resonance `r cite_pub("CR")`.
 - **Programming**: C
 
-#### Translational and Clinical Data Analysis
+### Translational and Clinical Data Analysis
 
 Statistical analyses.
 
