@@ -3,14 +3,14 @@ project:
   output-dir: docs
   resources:
     - pdfs/
-    
+
 bibliography: references.bib
 csl: ieee.csl
 
 website:
   title: "Joel R. Pradines"
   navbar:
-    background: primary 
+    background: primary
     foreground: light
     right:
       - href: index.qmd
@@ -23,6 +23,8 @@ website:
             href: https://joelRMath.github.io/EdgeCount/
           - text: "Heparan Sulfate (Java)"
             href: https://joelRMath.github.io/heparan-sulfate/
+          - text: "isoRouting Package (R)"
+            href: https://joelRMath.github.io/isoRouting/
       - icon: github
         href: https://github.com/joelRMath
       - icon: envelope
@@ -30,12 +32,9 @@ website:
 
 format:
   html:
-    theme: cosmo  
+    theme: cosmo
     fontsize: 1.2em
     css: styles.css
     include-after-body: footer.html
     toc: true
     toc-depth: 4
-
-
-
