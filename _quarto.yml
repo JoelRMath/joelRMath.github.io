@@ -8,27 +8,51 @@ bibliography: references.bib
 csl: ieee.csl
 
 website:
-  title: "Joel R. Pradines"
+  title: "Joël R. Pradines"
   navbar:
     background: primary
     foreground: light
     right:
       - href: index.qmd
         text: Home
+      - text: OR Prototypes
+        href: https://joelrmath.github.io/ORProto/
+        target: _blank
+      - text: Slide Decks
+        menu:
+          - text: "NSPIRE Inspection Optimization"
+            href: https://joelrmath.github.io/NSPIRE/slides/nspiresim_slides.html#/title-slide
+            target: _blank
+          - text: "Supply Organization (Behavioral Design)"
+            href: https://joelrmath.github.io/ORProto/slides/SupplyOrg.html#/title-slide
+            target: _blank
+          - text: "HVAC Fault Detection (isoRouting)"
+            href: https://joelrmath.github.io/ORProto/slides/isoRouting_slides.html#/title-slide
+            target: _blank
+          - text: "Service Request Analytics (Boston 311)"
+            href: https://joelrmath.github.io/descanalytics/slides/boston_311_slides.html#/title-slide
+            target: _blank
       - href: publications.qmd
         text: Publications
       - text: Software
         menu:
-          - text: "EdgeCount Package (R)"
-            href: https://joelRMath.github.io/EdgeCount/
-          - text: "Heparan Sulfate (Java)"
-            href: https://joelRMath.github.io/heparan-sulfate/
           - text: "isoRouting Package (R)"
-            href: https://joelRMath.github.io/isoRouting/
+            href: https://joelrmath.github.io/isoRouting/
+            target: _blank
+          - text: "EdgeCount Package (R)"
+            href: https://joelrmath.github.io/EdgeCount/
+            target: _blank
+          - text: "Heparan Sulfate (Java)"
+            href: https://joelrmath.github.io/heparan-sulfate/
+            target: _blank
+      - icon: linkedin
+        href: https://www.linkedin.com/in/joelrp/
+        target: _blank
       - icon: github
         href: https://github.com/joelRMath
+        target: _blank
       - icon: envelope
-        href: mailto:joelRMath@gmail.com
+        href: mailto:joelrmath@gmail.com
 
 format:
   html:
@@ -36,5 +60,6 @@ format:
     fontsize: 1.2em
     css: styles.css
     include-after-body: footer.html
+    link-external-newwindow: true
     toc: true
     toc-depth: 4

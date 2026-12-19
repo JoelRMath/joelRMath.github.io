@@ -1,5 +1,5 @@
 ---
-title: "Joel R. Pradines"
+title: "Joël R. Pradines"
 page-layout: full
 toc: true
 toc-location: left
@@ -11,6 +11,7 @@ toc-location: left
 ::: {.profile-links}
 [<i class="bi bi-github"></i> GitHub](https://github.com/joelRMath)
 [<i class="bi bi-envelope"></i> Email](mailto:joelrmath@gmail.com)
+[<i class="bi bi-diagram-3"></i> Explore my OR Prototypes](https://joelrmath.github.io/ORProto/){.btn-or target="_blank"}
 :::
 :::
 
@@ -29,34 +30,39 @@ cite_pub <- function(key) {
 
 ## Problem-Solving through Mathematical Modeling
 
-
 I am inherently multidisciplinary, and my core strength lies in the following approach to complex, novel challenges:
 
 1. **Conceptualization:** Framing real-world, operational problems within rigorous, formal structures (mathematics, statistics, and psychology).
 2. **Rapid Learning:** Quickly internalizing and mastering the specific theoretical frameworks required for the domain.
 3. **Solution Delivery:** Translating quantitative analysis and model structures into functional tools and actionable insights.
 
-A rigorous, and often creative, mathematical formulation allows for the translation of complex phenomena into strategic advantages. While my background spans diverse scientific domains, my current focus is on **Operations Research and Applied Data Science**, where I build functional prototypes to solve logistical, operational, and organizational challenges.  
+A rigorous, and often creative, mathematical formulation allows for the translation of complex phenomena into strategic advantages. While my background spans diverse scientific domains, my current focus is on **Operations Research and Applied Data Science**, where I build functional prototypes to solve logistical, operational, and organizational challenges.
 
-#### [**Explore my Operations Research Prototypes**](https://joelRMath.github.io/ORProto/).
+The analytical engines driving these applied OR solutions are built upon the same rigorous mathematical, statistical, and computational foundations I have utilized throughout my scientific work.
 
-The analytical engines driving these applied OR solutions are built upon the same rigorous mathematical, statistical, and computational foundations I have utilized throughout my scientific work. Below is a detailed summary of this core expertise, organized by topic and supported by peer-reviewed publications.
+## Selected Slide Decks
 
+- [**Optimizing Property Maintenance Prior to Inspection**](https://joelrmath.github.io/NSPIRE/slides/nspiresim_slides.html#/title-slide){target="_blank"} — Discrete-event simulation of HUD NSPIRE prep timing, crew staffing, and unit sampling risk.
+- [**Sustainable Organization of Maintenance Supplies (Behavioral Design)**](https://joelrmath.github.io/ORProto/slides/SupplyOrg.html#/title-slide){target="_blank"} — Applying habit-change principles and hub-and-spoke storage to multi-site maintenance workspaces.
+- [**Anomaly Detection in Multivariate Time Series (isoRouting)**](https://joelrmath.github.io/ORProto/slides/isoRouting_slides.html#/title-slide){target="_blank"} — Unsupervised Isolation Forest fault categorization and live-stream routing on multi-sensor HVAC data.
+- [**Analysis of a Service Requests Dataset (Boston 311)**](https://joelrmath.github.io/descanalytics/slides/boston_311_slides.html#/title-slide){target="_blank"} — Operational analytics across 283,000 requests covering backlogs, SLA delays, spatial clusters, and technician notes.
+
+## Technical Foundations
 
 ### Network Analysis
 
-Development and applications of fast graph-based statistical methods (Edge-Count Statistics) derived in the context of the Random Graph with Given Expected Degrees (RGGED) model[^note2] .
+Development and applications of fast graph-based statistical methods (Edge-Count Statistics) derived in the context of the Random Graph with Given Expected Degrees (RGGED) model of [Chung and Lu (2002)](https://doi.org/10.1073/pnas.252631999){target="_blank"}.
 
-- **Topics**: Large and sparse network usage, fast network statistics based on RGGED modeling and data Analysis with prior knowledge, see publications `r cite_pub("JCB")`- `r cite_pub("recomb")` and the subsequent EdgeCount R package[^note3].
-- **Applications**: Development of the Pathway Resource & Information System (PARIS) `r cite_pub("PARIS")`-`r cite_pub("BB")`-`r cite_pub("BIOIT")`, identification of community structures in networks `r cite_pub("Prot")`, target discovery and enhancement of result reproducibility `r cite_pub("WAP")` 
-- **Programming**: R, R Package Development, R-shiny, Rmd and Java
+- **Topics**: Large and sparse network usage, fast network statistics based on RGGED modeling and data analysis with prior knowledge, see publications `r cite_pub("JCB")`-`r cite_pub("recomb")` and the subsequent [EdgeCount R package](https://joelrmath.github.io/EdgeCount/){target="_blank"}.
+- **Applications**: Development of the Pathway Resource & Information System (PARIS) `r cite_pub("PARIS")`-`r cite_pub("BB")`-`r cite_pub("BIOIT")`, identification of community structures in networks `r cite_pub("Prot")`, target discovery and enhancement of result reproducibility `r cite_pub("WAP")`
+- **Programming**: R, R Package Development, R-shiny, Rmd, Quarto, and Java
 
 ### Applied Mathematics and Optimization
 
 Contributions to mathematical and numerical methods necessary for solving high-dimensional problems.
 
-- **Topics**: Constrained Optimization (quadratic programming,  linear programming, heuristics), maximum entropy modeling, solutions to nonlinear algebraic systems.
-- **Publications**: Characterization of complex molecular mixtures `r cite_pub("HS")`- `r cite_pub("HSS")`-`r cite_pub("HSE")` and their reverse engineering for multiple sclerosis `r cite_pub("Equi")`, and solutions to complex ligand-protein systems `r cite_pub("MathB")`.
+- **Topics**: Constrained Optimization (quadratic programming, linear programming, heuristics), maximum entropy modeling, solutions to nonlinear algebraic systems.
+- **Publications**: Characterization of complex molecular mixtures `r cite_pub("HS")`-`r cite_pub("HSS")`-`r cite_pub("HSE")` and their reverse engineering for multiple sclerosis `r cite_pub("Equi")`, and solutions to complex ligand-protein systems `r cite_pub("MathB")`.
 - **Programming**: Java and C
 
 ### Stochastic and Excitable Dynamical Systems
@@ -69,11 +75,18 @@ Novel work in theoretical physics and mathematical biology, focusing on stochast
 
 ### Translational and Clinical Data Analysis
 
-Statistical analyses.
+Statistical modeling for endpoint clinical data analysis and biomarker predictive modeling.
 
 - **Topics**: Data analysis and predictive modeling.
-- **Publications**: H1N1 vaccination responses `r cite_pub("HIRD")`, drug equivalence `r cite_pub("Gexp")`, systemic sclerosis`r cite_pub("BioM")`-`r cite_pub("ACR17")`-`r cite_pub("PEGS")`-`r cite_pub("WAPpatent")`, and treatment responses in Long COVID `r cite_pub("axa1125")`.
+- **Publications**: H1N1 vaccination responses `r cite_pub("HIRD")`, drug equivalence `r cite_pub("Gexp")`, systemic sclerosis `r cite_pub("BioM")`-`r cite_pub("ACR17")`-`r cite_pub("PEGS")`-`r cite_pub("WAPpatent")`, and treatment responses in Long COVID `r cite_pub("axa1125")`.
 - **Programming**: R and Java
+
+### Programming & Technical Publishing
+
+Overview of core programming languages and documentation tools used across projects and publications.
+
+- **Languages:** R (package development, Shiny), C (many years of experience in numerical modeling and dynamical systems), Java, and some experience with Python.
+- **Technical Publishing:** Quarto, R Markdown, and LaTeX (many years of experience producing manuscripts, technical documentation, and presentations).
 
 ### Mentorship & Leadership
 
@@ -91,13 +104,6 @@ I enjoy fostering a culture of collaborative problem-solving.
 - M.S. Biomathematics, Biostatistics & Bioinformatics [Paris 7, France]
 - M.S. Biochemistry [Paris 7, France]
 
-[^note1]: **Luenberger, D, and Ye, Y.** *Linear and Nonlinear Programming*, 5th ed. (Springer, 2021). [[Link to Book]](https://doi.org/10.1007/978-3-030-59322-2){target="_blank"}:
-
-[^note2]: **Chung, F and Lu, L.** *The average distances in random graphs with given expected degrees*. (2002) PNAS, 99(25);15879--15882. [[link to Article]](https://doi.org/10.1073/pnas.252631999){target="_blank"}
-
-[^note3]: **Pradines, J.** *EdgeCount: A package for Edge-Count based analyses.* (2025). [[Link to Package]](https://joelrmath.github.io/EdgeCount/){target="_blank"}
-
-
 ```{r, echo=FALSE}
 knitr::knit_exit()
 ```
@@ -111,3 +117,5 @@ Efficiency in mathematical modeling requires experience and willingness to learn
 ::: {.clean-quote}
 "Skill and good judgement, with respect to problem formulation and interpretation of results, is enhanced through concrete practical experience and a thorough understanding of relevant theory....Problem formulation (i.e., modeling) itself always involves a critical tradeoff between building a mathematical model sufficiently complex to accurately capture the problem description and building a model that is tractable."
 :::
+
+[^note1]: **Luenberger, D, and Ye, Y.** *Linear and Nonlinear Programming*, 5th ed. (Springer, 2021). [[Link to Book]](https://doi.org/10.1007/978-3-030-59322-2){target="_blank"}

@@ -128,3 +128,26 @@ div.csl-entry:target::before {
   background-color: #0056b3;
   transform: scale(1.1);
 }
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.profile-links .btn-or {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background-color: #0073e6; /* matches Cosmo primary; use #0073e6 to match slides */
+  color: #ffffff !important;
+  padding: 0.3rem 0.85rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.profile-links .btn-or:hover {
+  background-color: #1967be;
+}
