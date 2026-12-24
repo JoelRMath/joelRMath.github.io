@@ -42,6 +42,7 @@ The analytical engines driving these applied OR solutions are built upon the sam
 
 ## Selected Slide Decks
 
+- [**Multi-Year Capital Expenditure Optimization (MILP)**](https://joelrmath.github.io/capexmilp/slides/capex_slides.html#/title-slide){target="_blank"} — Progressive MILP and Bertsimas–Sim robust optimization across 24 ring-fenced campuses, covering contractor batching, regional bulk-buying waves, and multiple-scenario stress testing.
 - [**Optimizing Property Maintenance Prior to Inspection**](https://joelrmath.github.io/NSPIRE/slides/nspiresim_slides.html#/title-slide){target="_blank"} — Discrete-event simulation of HUD NSPIRE prep timing, crew staffing, and unit sampling risk.
 - [**Sustainable Organization of Maintenance Supplies (Behavioral Design)**](https://joelrmath.github.io/ORProto/slides/SupplyOrg.html#/title-slide){target="_blank"} — Applying habit-change principles and hub-and-spoke storage to multi-site maintenance workspaces.
 - [**Anomaly Detection in Multivariate Time Series (isoRouting)**](https://joelrmath.github.io/ORProto/slides/isoRouting_slides.html#/title-slide){target="_blank"} — Unsupervised Isolation Forest fault categorization and live-stream routing on multi-sensor HVAC data.
@@ -61,7 +62,7 @@ Development and applications of fast graph-based statistical methods (Edge-Count
 
 Contributions to mathematical and numerical methods necessary for solving high-dimensional problems.
 
-- **Topics**: Constrained Optimization (quadratic programming, linear programming, heuristics), maximum entropy modeling, solutions to nonlinear algebraic systems.
+- **Topics**: Constrained Optimization (linear, mixed-integer linear, and quadratic programming, budgeted robust optimization, heuristics), maximum entropy modeling, solutions to nonlinear algebraic systems.
 - **Publications**: Characterization of complex molecular mixtures `r cite_pub("HS")`-`r cite_pub("HSS")`-`r cite_pub("HSE")` and their reverse engineering for multiple sclerosis `r cite_pub("Equi")`, and solutions to complex ligand-protein systems `r cite_pub("MathB")`.
 - **Programming**: Java and C
 
@@ -115,7 +116,7 @@ Modeling is a universal skill, utilized across fields from physics, chemistry an
 Efficiency in mathematical modeling requires experience and willingness to learn, as Luenberger and Ye state[^note1]:
 
 ::: {.clean-quote}
-"Skill and good judgement, with respect to problem formulation and interpretation of results, is enhanced through concrete practical experience and a thorough understanding of relevant theory....Problem formulation (i.e., modeling) itself always involves a critical tradeoff between building a mathematical model sufficiently complex to accurately capture the problem description and building a model that is tractable."
+"Skill and good judgement, with respect to problem formulation and interpretation of results, is enhanced through concrete practical experience and a thorough understanding of relevant theory....Problem formulation (i.e., modeling) itself always involves a critical tradeoff between building a mathematical model sufficiently complex to accurately capture the problem description and building a model that is tractable." 
 :::
 
 [^note1]: **Luenberger, D, and Ye, Y.** *Linear and Nonlinear Programming*, 5th ed. (Springer, 2021). [[Link to Book]](https://doi.org/10.1007/978-3-030-59322-2){target="_blank"}

@@ -20,6 +20,9 @@ website:
         target: _blank
       - text: Slide Decks
         menu:
+          - text: "Capital Expenditure Optimization (MILP)"
+            href: https://joelrmath.github.io/capexmilp/slides/capex_slides.html#/title-slide
+            target: _blank
           - text: "NSPIRE Inspection Optimization"
             href: https://joelrmath.github.io/NSPIRE/slides/nspiresim_slides.html#/title-slide
             target: _blank
